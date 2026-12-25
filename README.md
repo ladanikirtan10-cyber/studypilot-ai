@@ -31,7 +31,7 @@ Open the address Vite prints, choose **Sign In**, then **Use the sample account*
 | `npm run test:e2e` | Browser tests against the production build. Run `npx playwright install chromium` once first |
 | `node scripts/screenshots.mjs` | Retake `docs/screenshots` from a running preview on port 4199 |
 
-The app uses client-side routes, so a static host must serve `index.html` for unknown paths.
+The app uses client-side routes, so a static host must serve `index.html` for unknown paths. `vercel.json` does this for Vercel and sets the security headers and caching. Vercel deploys each push to `main`.
 
 ## Demo mode
 
